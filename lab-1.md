@@ -20,3 +20,8 @@ ScreenShots and Explanations:
 The screenshot shows the 'Hello World' android application executed in the emulator.
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/emulator.png)
+
+
+5)The class Diagram for the Bank ATM is presented below 
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/bank%20ATM%20(1).png)
