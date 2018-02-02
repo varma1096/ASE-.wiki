@@ -1,1 +1,13 @@
+Tasks to be done in lab Assignment 1 :
+1)Create Hello World App in android and briefly summarize the steps in the wiki page
+
+2)Create GitHub Account.Create a repository by name "CS5551_teamname_labassignments" Create 2 (Source and Documentation) directories in local GitHub and push it to remote
+
+3)Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+
+4)Create Wiki pageCreate a wiki page for your lab assignment through GitHub. Put the screenshots of analytics graph under documentation directory in the local and sync it to remote GitHubWiki Guidelines: a)The wiki page should highlight each team members contribute towards completion of the assignment b)The page should be nicely documented with output screenshots and small code snippets with explanation c)The page may have references or tutorials you referred towards completion of the assignment d)The page should have the contribution chart
+
+5)Creatly ToolDraw the class diagram for bank ATM
+
+1)Screenshot for the Xml code snippet :
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/xml%20code.png)
