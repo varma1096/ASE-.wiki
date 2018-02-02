@@ -38,6 +38,14 @@ Milestone 2
 Milestone 3
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Milestone3%20.png)
 
+Screenshot for the git folder(local):
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Screenshot%20(3).png)
+
+Pushing to the remote :
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20pushing.png)
+
 5)The class Diagram for the Bank ATM is presented below 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/bank%20ATM%20(1).png)
