@@ -40,7 +40,8 @@ Milestone 3
 
 Screenshot for the git folder(local):
 
-![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Screenshot%20(3).png)
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git1%20(2).png)
+
 
 Pushing to the remote :
 
