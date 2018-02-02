@@ -21,6 +21,19 @@ The screenshot shows the 'Hello World' android application executed in the emula
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/emulator.png)
 
+3) Zenhub Tool Iterations and tasks.
+
+Contributions
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/ZENHUB1.png)
+
+Milestone 1
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Milestone%201.png)
+
+Milestone 2
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Milestone%202.png)
+
+Milestone 3
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Milestone3%20.png)
 
 5)The class Diagram for the Bank ATM is presented below 
 
