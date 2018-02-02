@@ -9,5 +9,10 @@ Tasks to be done in lab Assignment 1 :
 
 5)Creatly ToolDraw the class diagram for bank ATM
 
+
+ScreenShots and Explanations:
+
+
 1)Screenshot for the Xml code snippet :
+
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/xml%20code.png)
