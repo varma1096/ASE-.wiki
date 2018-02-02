@@ -36,7 +36,6 @@ Pushing to the remote :
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20pushing.png)
 
 
-![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20initial.png)
 
 3) Zenhub Tool Iterations and tasks.
 
