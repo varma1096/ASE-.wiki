@@ -13,8 +13,10 @@ Tasks to be done in lab Assignment 1 :
 ScreenShots and Explanations:
 
 
-1)Screenshot for the Xml code snippet :
-        
-        After installing the Android Studio, We create an XML file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
+1)After installing the Android Studio, We create an XML file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size.
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/xml%20code.png)
+
+The screenshot shows the 'Hello World' android application executed in the emulator.
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/emulator.png)
