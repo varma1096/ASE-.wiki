@@ -17,6 +17,9 @@ ScreenShots and Explanations:
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/xml%20code.png)
 
+Java code :
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Screenshot%20(3).png)
+
 The screenshot shows the 'Hello World' android application executed in the emulator.
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/emulator.png)
