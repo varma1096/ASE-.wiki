@@ -24,6 +24,20 @@ The screenshot shows the 'Hello World' android application executed in the emula
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%201/Android%20-Hello%20World/emulator.png)
 
+2)Screenshot for the git folder(local):
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20initial.png)
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git1%20(2).png)
+
+
+Pushing to the remote :
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20pushing.png)
+
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20initial.png)
+
 3) Zenhub Tool Iterations and tasks.
 
 Contributions
@@ -38,14 +52,6 @@ Milestone 2
 Milestone 3
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Milestone3%20.png)
 
-Screenshot for the git folder(local):
-
-![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git1%20(2).png)
-
-
-Pushing to the remote :
-
-![](https://github.com/varma1096/ASE-/blob/master/Lab%201/git%20pushing.png)
 
 5)The class Diagram for the Bank ATM is presented below 
 
