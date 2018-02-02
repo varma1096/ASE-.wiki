@@ -26,8 +26,10 @@ Application we have created with the given requirements
 
 CSS stands for Cascading Style Sheets. CSS describes how HTML elements are to be displayed on the screen, paper, or in other media. CSS saves a lot of work. It can control the layout of multiple web pages all at once. External stylesheets are stored in CSS files. We have added the background colors and other changes like font and background images with CSS.
 
-![] https://github.com/varma1096/ASE-/blob/master/ICP2/Documentation/git1.png)
+![](https://github.com/varma1096/ASE-/blob/master/ICP2/Documentation/git1.png)
+
 Git folders 
+
 ![](https://github.com/varma1096/ASE-/blob/master/ICP2/Documentation/git2.png)
 
 
