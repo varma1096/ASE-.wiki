@@ -22,7 +22,11 @@ One request is to obtain the calories and weight of the entered quantity of food
 ![](https://github.com/varma1096/ASE-/blob/master/ICP3/Documentation/watson%20key.png)
 
 
-Here's the result.After entering the type of food along with the quantity ,it will display the result.After we obtain the result, the page is gonna be redirected to watson platform which will pronounce the result .
+Here's the result.After entering the type of food along with the quantity ,it will display the result.After we obtain the result, the page is gonna be redirected to watson's platform which will pronounce the result .
+
+
 ![](https://github.com/varma1096/ASE-/blob/master/ICP3/Documentation/r1.png)
 
 ![](https://github.com/varma1096/ASE-/blob/master/ICP3/Documentation/r2.png)
+
+![](https://github.com/varma1096/ASE-/blob/master/ICP3/Documentation/watson%20speech.png)
