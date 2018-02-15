@@ -40,7 +40,16 @@ And the retrieved list of Youtube videos for the searched keyword is shown below
 
 ![](https://github.com/varma1096/ASE-/blob/master/Lab%20Assignment%202/Documentation/youtube.jpeg)
 
+3)Contact Page with details :
 
+![](https://github.com/varma1096/ASE-/blob/master/Lab%20Assignment%202/Documentation/Contact.png)
+
+
+5)Checking code Quality in JSLint :
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%20Assignment%202/Documentation/JSLint1.png)
+
+![](https://github.com/varma1096/ASE-/blob/master/Lab%20Assignment%202/Documentation/JSlint%202.png)
 
 
 
