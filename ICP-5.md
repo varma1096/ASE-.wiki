@@ -1,6 +1,8 @@
 
 Name :Rajiv Varma Chithari Amaravathi
+
 class id :4
+
 Tasks to be done in ICP 5:
 
 Modify the MyMapsActivity class to display user’s current location with a marker on the mapHint: 
@@ -21,7 +23,7 @@ ScreenShots and Explanations:
 ![](https://github.com/varma1096/ASE-/blob/master/ICP5/Docmentation/key%20manifest.png)
 
 
-2)
+2)We imported the location package in order to fetch the latitude and longitude of the current location and display our current location with a marker.
 
 ![](https://github.com/varma1096/ASE-/blob/master/ICP5/Docmentation/java.png)
 
