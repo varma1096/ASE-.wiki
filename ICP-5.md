@@ -25,7 +25,7 @@ ScreenShots and Explanations:
 
 2)We imported the location package in order to fetch the latitude and longitude of the current location and display our current location with a marker.
 
-![](https://github.com/varma1096/ASE-/blob/master/ICP5/Docmentation/java.png)
+![](https://github.com/varma1096/ASE-/blob/master/ICP5/Docmentation/java%20code.png)
 
 3)Executing the application in the emulator gives us the current location with the written marker in the java code.
 
