@@ -7,7 +7,8 @@ Create an application using client-server model from MEAN stack framework:
 The below snapshot shows retrieving the location details when address is given as an input to the application.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP8/Documentation/App.png)
-Code to create a server .
+
+Code to create a server and to parse the request that contains the file name.Basically it is the code for requesting and getting the response thus implementing client Server Architecture.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP8/Documentation/COde%201.png)
 
