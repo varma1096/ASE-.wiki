@@ -1,1 +1,49 @@
--
+Create an ionic application having
+
+1.Login and Registration Pages:
+The application should have the login page for the existing user and the registration page for new users (You can use part of work done in class Exercise)
+
+2.Homepage
+The Page should be Mashup of at least Two Web Services (refer to the web services from the spreadsheet). 
+One of them should be from the list of knowledge/Machine learning/AI services and they should be different from the two services you used in your previous Lab assignments. 
+
+3.Testing
+Write at least 3-unit test cases related to your application
+
+4.Plugin 
+Use at least one Cordova plugin related to your project 
+
+5.Performance:
+Use YSlow to analyze the performance of all your pages
+
+6.Deployment:
+Deploy the application to your android device/ ionic Lab
+
+7.User Interface:
+The application should have good UI/UX.
+
+## Screenshots
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%20%26%20Signup.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%201.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Signup.png)
+
+Clarifai is an artificial intelligence company that excels in visual recognition, solving real-world problems for businesses.
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application%201.png)
+
+YSlow is a tool that analyses your page and tells you why it's slow. You can significantly reduce the page loading times and improve the user experience by running the tool and implementing its checklist-style suggestions. It also happens to be a free and open source.
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Yslow%201.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/YSlow%202.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/YSlow%203.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Test%20cases.png)
+
+Link to Source Code: https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/Lab%20Assignment%204/Source
