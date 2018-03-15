@@ -11,10 +11,10 @@ The below snapshot shows retrieving the location details when address is given a
 Code to create a server and to parse the request that contains the file name.Basically it is the code for requesting and getting the response thus implementing client Server Architecture.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP8/Documentation/COde%201.png)
-
+The code on the client side in which a callback function is used to get the response.
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(114).png)
-
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP8/Documentation/Code%202.png)
+Code where in the APIs are used.
+![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(115).png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP8/Documentation/Server%20Running.png)
 
