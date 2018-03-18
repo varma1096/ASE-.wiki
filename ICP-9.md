@@ -10,9 +10,11 @@
 After signing up for mlab, we've created a database name 'mydb' in order to store the information. After the insert operations , it is reflected in the mlab account.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/mlab.png)
 
-The url is obtained from the mlab
+The url  has to be included in the code for the data to be reflected in the mlab .We select the url from the mlab account including the dbuser and password so that our application has access to that collection.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/Connection.png)
+
+The snapshot shows the attributes that are to be inserted to the collection called 'ase'.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/Insert.png)
 
