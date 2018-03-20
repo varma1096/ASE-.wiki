@@ -15,8 +15,11 @@ The url  has to be included in the code for the data to be reflected in the mlab
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/Connection.png)
 
 The snapshot shows the attributes that are to be inserted to the collection called 'ase'.
+And have been inserted successfully.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/Insert.png)
+
+The following code is used to search for the details using the phone number in the collection called 'ase'.It successfully retrieves the details.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP9/Documentation/Search.png)
 
