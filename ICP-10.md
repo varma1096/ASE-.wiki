@@ -1,7 +1,7 @@
 
 **Heroku Deployment : **
 
-
+We have used Optical Character Recognition API in our project.
 
 Logging in with the credentials 
 
@@ -13,6 +13,9 @@ Logging in with the credentials
 
 Verifying the Deployment 
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(133).png)
-
+The Text to be recognized.
+![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(146).png)
+It recognizes the text displayed in the picture.
+![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(144).png)
 
 
