@@ -20,7 +20,7 @@ Verifying the Deployment
 The Text to be recognized.
 
 
-![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(146).png)
+![](https://github.com/varma1096/ASE-/blob/master/a1.png)
 
 
 It recognizes the text displayed in the picture.
